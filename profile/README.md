@@ -43,3 +43,6 @@ We build the software behind our sites ourselves. We also publish open MLX ports
 | [Qwen3.6-35B-A3B-LayerFit-MLX](https://huggingface.co/netprojects/Qwen3.6-35B-A3B-LayerFit-MLX-3bit) | Qwen's Qwen3.6-35B-A3B mixture-of-experts model (35B, ~3B active) built with LayerFit™, our per-layer bit search; vision kept, 2-bit build is text-only for 16 GB Macs | [4-bit](https://huggingface.co/netprojects/Qwen3.6-35B-A3B-LayerFit-MLX-4bit) · [3-bit](https://huggingface.co/netprojects/Qwen3.6-35B-A3B-LayerFit-MLX-3bit) · [2.5-bit](https://huggingface.co/netprojects/Qwen3.6-35B-A3B-LayerFit-MLX-2.5bit) · [2-bit (16 GB Macs)](https://huggingface.co/netprojects/Qwen3.6-35B-A3B-LayerFit-MLX-2bit) |
 
 All builds in one place: the [NetProjects MLX builds collection](https://huggingface.co/collections/netprojects/netprojects-mlx-builds-6ae3b2683a59a1b4fc4c0c3a). Website: [netprojects.com](https://netprojects.com).
+
+NetGenuine™, the AI text detector that says "Not sure" when it isn't: https://netprojects.com/netgenuine-ai-detection
+
